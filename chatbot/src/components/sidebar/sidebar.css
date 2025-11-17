@@ -1,0 +1,46 @@
+.sidebarDiv {
+    width: 30%;
+    height: 100vh;
+    background-color: #1e1e1e;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.lista-chats {
+    display: flex;
+    flex-direction: column; /* NO row */
+    gap: 10px;
+}
+
+.chat-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    background: #2b2b2b;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.chat-item.true {
+    background: #444;
+}
+
+.newChat {
+    width: 100%;
+    padding: 10px;
+    background: #007aff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+
+/*
+{}
+{}
+{}
+{}
+{}*/

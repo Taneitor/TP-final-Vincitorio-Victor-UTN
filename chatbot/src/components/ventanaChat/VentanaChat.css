@@ -1,0 +1,115 @@
+.ventana-chat {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  background-color: #292929;
+  height: 100vh;
+}
+
+.vacio {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 22px;
+  color: gray;
+}
+
+.header {
+   width: 100%;
+    padding: 10px;
+    padding-left: 25px;
+    background: #429dff;
+    border: none;
+    border-radius: 8px;
+  
+}
+.info{
+    margin-left: 25px;
+    display: flex;
+    justify-content: space-around
+}
+.online{
+    color: rgb(0, 180, 0);
+    font-weight: bold
+}
+.offline{
+    color: rgb(145, 0, 0);
+    font-weight: bold;
+}
+
+.mensajes {
+  flex: 1;
+  padding: 15px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.mensaje {
+  max-width: 70%;
+  padding: 10px;
+  border-radius: 10px;
+  position: relative;
+  left:15%
+}
+
+.mio {
+  background: #2421e26d;
+  padding-right: 15px;
+  border-radius: 10px;
+  text-align: right;
+}
+
+.otro {
+  background: #2421e26d;
+  padding-left: 15px;
+  border-radius: 10px;
+}
+
+.hora {
+  font-size: 10px;
+  opacity: 0.7;
+  margin-top: 4px;
+  display: block;
+  text-align: right;
+}
+
+.mensaje.mio .autor {
+  font-size: 10px;
+  opacity: 0.7;
+  margin-top: 4px;
+  display: block;
+  text-align: right;
+}
+
+.mensaje.otro .autor {
+  font-size: 10px;
+  opacity: 0.7;
+  margin-top: 4px;
+  display: block;
+  text-align: left;
+}
+
+
+.input-area {
+  display: flex;
+  padding: 10px;
+  gap: 10px;
+}
+
+.input-area input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+input:focus {
+  outline: none;
+}
+
+.enviar {
+  padding: 10px 15px;
+  cursor: pointer;
+}
+
